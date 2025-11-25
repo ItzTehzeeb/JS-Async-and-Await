@@ -1,0 +1,22 @@
+<html>
+
+<head>
+    <title>null :) </title>
+</head>
+
+<body>
+    <h1>ASYNC AND AWAIT!!!</h1>
+    <p id="result"></p>
+</body>
+<script>
+    async function multiply(a, b) {
+        let response = await a * b;
+        display(response)
+    }
+    function display(answer) {
+        document.getElementById("result").innerHTML = answer;
+    }
+    multiply(7, 5)
+</script>
+
+</html>
